@@ -52,3 +52,32 @@ button {
     margin-top: 20px;
     gap: 20px;
 }
+
+nav {
+    background-color: #e4b6b3;
+    padding: 10px;
+}
+nav ul {
+    display: flex;
+    list-style-type: none;
+    padding: 0;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #c24a40;
+    font-weight: bold;
+    border-radius: 5px;
+    padding: 5px 10px;
+}
+
+nav a:hover {
+    background-color: #f9f1f0;
+}
+button:hover {
+    background-color: #a03a31;
+}
+
